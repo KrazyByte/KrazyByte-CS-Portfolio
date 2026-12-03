@@ -1,4 +1,4 @@
-# KrazyByte CS Portfolio 💻
+ # KrazyByte CS Portfolio 💻
 
 Welcome to my Computer Science portfolio!
 
