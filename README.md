@@ -1,24 +1,40 @@
-<<<<<<< HEAD
-# KrazyByte CS Portfolio
+# KrazyByte CS Portfolio 💻
 
-Welcome to my Computer Science learning portfolio.
+Welcome to my Computer Science portfolio!
 
-I am a Computer Science student at RVTTI. This repository contains my learning activities, practical exercises, academic projects, and experiments.
+I am a Computer Science student at Rift Valley Technical Training Institute (RVTTI), passionate about programming, web development, databases, networking, and IT support.
 
-## Areas of Learning
+This repository showcases my learning journey, practical exercises, academic projects, and personal experiments.
+
+## 🛠️ Technical Skills
 
 - Python
 - Java
 - C++
-- Web Development
-- Database Management
+- HTML & CSS
+- JavaScript
+- Database Management (MySQL)
 - Computer Networking
-- Computer Systems and IT Support
+- Computer Hardware and IT Support
 
-## Goal
+## 📂 Projects
 
-To develop practical programming and IT skills through continuous learning and project development.
-=======
-# KrazyByte-CS-Portfolio
-A Computer Science learning portfolio featuring programming, web development, databases, networking, and IT support projects.
->>>>>>> 9a8f3d905e7f4c596600dd001bf4f69bb4842693
+My portfolio includes:
+
+- Programming exercises and applications.
+- Database projects.
+- Web development experiments.
+- Networking practical exercises.
+- Computer troubleshooting projects.
+
+## 🎯 Career Goal
+
+To develop practical technical skills, build useful software solutions, and grow into a professional software developer and IT specialist.
+
+## 📫 Contact
+
+GitHub: [@KrazyByte](https://github.com/KrazyByte)
+
+---
+
+**Keep Learning. Keep Building. Keep Growing.**
